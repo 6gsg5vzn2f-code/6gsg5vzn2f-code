@@ -3,6 +3,8 @@
 <!--
 **6gsg5vzn2f-code/6gsg5vzn2f-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
+![](https://i.imgur.com/gXVEoW3.png)
+
 Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
